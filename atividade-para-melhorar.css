@@ -1,0 +1,383 @@
+/*corpo do site*/
+body {
+      background-color: rgb(18, 18, 20);
+      color: rgb(245, 245, 245);
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/*cabesario*/
+header {
+        background-color: rgb(53, 52, 52);
+        text-align: center;
+        padding: 10px ;
+}
+
+/*menu*/
+nav {
+     margin-top: 10px;   
+}
+nav a {
+   color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0;
+    background: #ff1a1a;
+    transition: width 0.3s;
+    margin: auto;
+}
+
+nav a:hover {
+        color: #ff1a1a;
+
+}   
+nav a:hover::after {
+    width: 100%;
+}
+
+/*conteúdo principal*/
+main {
+    padding: 20px;
+    background: rgb(26, 26, 29);
+}
+
+/*secão*/
+section {
+        background-color:rgba(248, 0, 0, 0.178);
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 15px;
+        border-left: 4px solid #9900ffe5;
+
+}
+
+/*titulos*/
+h1 {
+    margin: 0px;
+    color: rgb(220, 30, 50)
+}
+
+h2 {
+    color:rgb(255, 60, 80)
+}
+
+h3 {
+    color:rgb(220, 30, 50)
+}
+
+/*listas*/
+ul,ol {
+        padding-left: 25px;
+}
+
+/*img*/
+img {
+    max-width: 50%;
+    border-radius: 30px;
+}
+img :hover {
+        transform: scale(1.30);
+
+}
+img ::after {
+        content: "";
+        display: block;
+        height: 2px;
+        width: 0;
+}
+img :hover ::after {
+       transform: perspective(10.3s);
+        
+}
+
+.card{
+    position:relative;
+    display:inline-block;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.card img{
+    width:250px;
+    height:150px;
+    transition:0.4s;
+}
+
+/* cresce */
+.card:hover img{
+    transform:scale(1.2);
+}
+
+/* nome escondido */
+.card::after{
+    content:"Miles morales";
+    position:absolute;
+    bottom:-50px;
+    left:0;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    color:white;
+    text-align:center;
+    padding:10px;
+    transition:0.4s;
+}
+
+/* aparece */
+.card:hover::after{
+    bottom:0;
+}
+
+img{
+    width:250px;
+    height:150px;
+    border-radius:20px;
+    transition:0.4s ease;
+    cursor:pointer;
+}
+
+/* efeito ao passar o mouse */
+img:hover{
+    transform:scale(2.15);
+    box-shadow:0 0 25px red;
+}
+
+/* tabela*/
+table {
+        width: 50%;
+        border-collapse: 8px;
+}
+
+/*LINHA e COLUNAS*/
+th, td {
+        border: 1px solid rgb(167, 0, 0);
+        padding: 10px;
+        text-align: center;
+
+}
+th {
+    background-color: rgb(75, 2, 2);
+    color:rgba(255, 0, 0, 0.699)
+
+}
+
+
+/*fomulario*/
+form {
+      display: block;   
+}
+input, textarea {
+        width: 100px;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid rgb(255, 8, 8);
+        border-radius: 5px;
+        background-color: rgba(236, 91, 65, 0.507);
+}
+
+.faq, .pergunta {
+        background: #111;
+        border: 1px solid #ff1a1a33;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 6px;
+        transition: 0.3s;
+}
+.faq:hover, .pergunta:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 10px #ff1a1a;
+}
+
+
+/*botton*/
+button {
+        background-color: rgb(170, 2, 2);
+        color:aliceblue;
+        padding: 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+ }
+button:hover {
+        transform: scale(1.25);
+        background-color: rgb(255, 0, 0);
+        text-transform: uppercase;
+}
+select {
+        color:rgb(253, 253, 253);
+        background-color: crimson;
+        text-align: center;
+    }
+input {
+       padding-right: 35px; 
+}
+
+
+/*rodape*/
+footer {
+        color: rgb(255, 255, 255);
+        text-align: center;
+        text-transform: uppercase;
+}
+
+footer:hover {
+        transform: scale(1.30)
+}
+
+
+/*aquipe*/
+.servico, .membro {
+          background: #111;
+    border: 1px solid #ff1a1a33;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.servico:hover, .membro:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px #ff1a1a;
+}
+
+/* Inputs */
+input,
+select,
+textarea{
+    width: 280px;
+    padding: 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #ff5757;
+    color: black;
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+/* textarea */
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+/* animação */
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+/* checkbox */
+.checkbox-area{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 22px;
+}
+
+input[type="checkbox"]{
+    width: 45px;
+    height: 45px;
+}
+
+/* botão */
+button{
+    width: 280px;
+    padding: 25px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #ff5757;
+    color: black;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* hover */
+button:hover{
+    transform: scale(1.05);
+    background: #ff6b6b;
+}
+
+/* animação inicial */
+form{
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* celular */
+@media(max-width: 768px){
+
+    form{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    input,
+    select,
+    textarea,
+    button{
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+    h2 {
+        font-size: 22px;
+    }
+    img {
+        font-size: small;
+    }
+    nav a {
+            padding: 10px;
+ }
+    nav {
+        border-radius: 20px;
+    }
+
+#imagens {
+    text-align: center;
+    
+}
+
+img:hover{
+    transform:scale(1.50);
+    box-shadow:0 0 25px red;
+}
+
+
+
+
+
+
+}
