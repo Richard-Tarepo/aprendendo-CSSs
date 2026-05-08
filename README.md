@@ -1,2 +1,2 @@
 # aprendendo-CSSs
-aprender java e css bom demais
+fazer uma coisa boa
